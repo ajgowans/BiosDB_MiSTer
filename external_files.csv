@@ -81,6 +81,7 @@ games/PC8001/boot.rom,https://archive.org/download/mister_bios_db/PC8001.zip/boo
 games/PC8001/boot1.rom,https://archive.org/download/mister_bios_db/PC8001.zip/boot1.rom,163840,5b6a8c13cd5e9cf21221829a2b4b3295,bios,overwrite:false,
 games/PC8001/boot2.rom,https://archive.org/download/mister_bios_db/PC8001.zip/boot2.rom,262144,9a855f1d4714892c2db501225399d50a,bios,overwrite:false,
 games/PC8801/boot.rom,https://archive.org/download/mister_bios_db/PC88.zip/boot.rom,393216,9f3ec09d19a0768f01fdbf2826ed3253,bios,overwrite:true,
+games/PCFX/boot.rom,https://archive.org/download/mister_bios_db/PCFX.zip/boot.rom,1048576,8eedd3db0d1a3ba496d8f4ce3433bc63,bios,overwrite:false,
 games/Pippin/boot.rom,https://archive.org/download/mister_bios_db/Pippin.zip/boot.rom,4194304,a52528e9ce8c35df485ebaa8000bfc93,bios,overwrite:false,
 games/PocketChallengeV2/boot.rom,https://archive.org/download/mister_bios_db/WonderSwan.zip/boot.rom,4096,54b915694731cc22e07d3fb8a00ee2db,bios mgl-bios,overwrite:false,
 games/PocketChallengeV2/boot1.rom,https://archive.org/download/mister_bios_db/WonderSwan.zip/boot1.rom,8192,880893bd5a7d53fff826bd76a83d566e,bios mgl-bios,overwrite:false,
