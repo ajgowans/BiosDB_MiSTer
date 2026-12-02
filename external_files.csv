@@ -22,6 +22,8 @@ games/COCO3/boot2.rom,https://archive.org/download/mister_bios_db/CoCo3.zip/boot
 games/COSMAC-VIP/boot0.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot0.rom,512,acaa27327d868fded325f212ee97850a,bios,overwrite:false,
 games/COSMAC-VIP/boot1.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot1.rom,512,0590cecd0fe4fb3ba50e20762b70baa6,bios,overwrite:false,
 games/CreatiVision/boot.rom,https://archive.org/download/mister_bios_db/CreatiVision.zip/Laser_2001_Bootrom.rom,16384,4dfadfb1158f84e2df2b85b13f303986,bios,overwrite:false,
+games/EXL100/boot.rom,https://archive.org/download/mister_bios_db/EXL100.zip/boot.rom,144896,3545099cec8ce7d5dfc28ccc2f542022,bios,overwrite:false,
+games/EXL100/boot2.vhd,https://archive.org/download/mister_bios_db/EXL100.zip/boot2.vhd,16384,ce338fe6899778aacfc28414f2d9498b,bios,overwrite:false,
 games/FM-7/boot.rom,https://archive.org/download/mister_bios_db/FM7.zip/boot.rom,131072,a330817f8f7ced752a7bcc8dfba8fd2e,bios,overwrite:false,
 games/FM-7/boot1.rom,https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom,196608,ca6ec60febc9003eb079923bea694d02,bios,overwrite:false,
 games/Gamate/boot.rom,https://archive.org/download/mister_bios_db/Gamate.zip/Gamate/gamate_boot.rom,4096,ef67993a94503c4b7798b5901c7dda52,bios,overwrite:false,
