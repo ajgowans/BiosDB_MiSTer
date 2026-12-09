@@ -132,7 +132,6 @@ games/SNES/bsx_bios.rom,https://archive.org/download/mister_bios_db/SNES.zip/BS-
 games/SonySMC777/boot.rom,https://archive.org/download/mister_bios_db/SonySMC777.zip/boot.rom,160768,c498b19eb3fbee0748819e702fb49634,bios,overwrite:false,
 games/Sun-2/boot0.rom,https://archive.org/download/mister_bios_db/Sun-2.zip/boot0.rom,32768,7c3c88f21e215bb41c88abd8b70e2d9e,bios,overwrite:false,
 games/Sun-3/boot0.rom,https://archive.org/download/mister_bios_db/Sun-3.zip/boot0.rom,65536,b28fad5cdf2ed937cfa87d8808514b40,bios,overwrite:false,
-games/SunSparcStation/boot.rom,https://archive.org/download/mister_bios_db/SunSparcStation.zip/boot.rom,398064,72d937eaa78917a72d15a073d141b526,bios,overwrite:false,
 games/SunSparcStation/SunOBP.rom,https://archive.org/download/mister_bios_db/SunSparcStation.zip/SunOBP.rom,524288,910bd7306fcec38361fc4c3a2be50fa0,bios,overwrite:false,
 games/SuperAcan/boot0.rom,https://archive.org/download/mister_bios_db/SuperAcan.zip/BIOS%2Finternal_68k.bin,4096,53c4343e062bb3b337370bbb58e64d16,bios,overwrite:false,
 games/SuperAcan/boot1.rom,https://archive.org/download/mister_bios_db/SuperAcan.zip/BIOS%2Finternal_6502_1.bin,8192,c5bab9c8148578cda8a7bc6098e7fb52,bios,overwrite:false,
