@@ -13,3 +13,5 @@ db_url = https://raw.githubusercontent.com/ajgowans/BiosDB_MiSTer/db/bios_db.jso
 ```
 
 Once you've done this, next time you run downloader, the BIOS will get installed too.
+
+Maintainers can follow the [Codex Cloud update guide](docs/cloud-updates.md) to publish BIOS packs from a phone.
