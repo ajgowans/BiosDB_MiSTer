@@ -21,6 +21,8 @@ games/COCO3/boot1.rom,https://archive.org/download/mister_bios_db/CoCo3.zip/boot
 games/COCO3/boot2.rom,https://archive.org/download/mister_bios_db/CoCo3.zip/boot2.rom,8192,171fb7a5d3b808565295b45c773abaaf,bios,overwrite:false,
 games/COSMAC-VIP/boot0.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot0.rom,512,acaa27327d868fded325f212ee97850a,bios,overwrite:false,
 games/COSMAC-VIP/boot1.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot1.rom,512,0590cecd0fe4fb3ba50e20762b70baa6,bios,overwrite:false,
+games/COSMAC-VIP/boot2.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot2.rom,768,1700849a3e2c06d5fc816ebd011ce579,bios,overwrite:false,
+games/COSMAC-VIP/boot3.rom,https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot3.rom,2048,48072e406c9a40057f220ebc00a72c46,bios,overwrite:false,
 games/CreatiVision/boot.rom,https://archive.org/download/mister_bios_db/CreatiVision.zip/Laser_2001_Bootrom.rom,16384,4dfadfb1158f84e2df2b85b13f303986,bios,overwrite:false,
 games/DECAlphaStation200/boot0.rom,https://archive.org/download/mister_bios_db/DecAlphaStation200.zip/DecAlphaStation200%2Fboot0.rom,1048576,6f04ff46fa62fa78646a75a431a4ac0e,bios,overwrite:false,
 games/DECAlphaStation200/boot1.rom,https://archive.org/download/mister_bios_db/DecAlphaStation200.zip/DecAlphaStation200%2Fboot1.rom,65536,46993885b1c0c1193fd034d566f4a5bd,bios,overwrite:false,
