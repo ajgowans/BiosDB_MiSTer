@@ -30,6 +30,6 @@ jobs:
         if [ ! -f db.json ]; then exit 0; fi
 
         python3 .github/add_neogeo_unibios.py
-        git add bios_db.json bios_db.json.zip
+        git add bios_db.json bios_db.json.zip db.json.zip
         git commit -m "Creating bios_db DB"
         git push origin db

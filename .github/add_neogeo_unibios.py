@@ -1,8 +1,19 @@
+import csv
 import json
 import zipfile
 
 with open('db.json', 'r') as file:
     data = json.load(file)
+
+# The upstream builder forces overwrite off for boot.rom, even when the CSV
+# explicitly requests the NUON firmware upgrade. Honour just that entry.
+with open('external_files.csv', newline='') as file:
+    for row in csv.reader(file):
+        if len(row) > 5 and row[0] == 'games/NUON/boot.rom' and 'overwrite:true' in row[5].split():
+            data['files'][row[0]]['overwrite'] = True
+            with zipfile.ZipFile('db.json.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
+                archive.writestr('db.json', json.dumps(data))
+            break
 
 del data['base_files_url']
 del data['db_url']
