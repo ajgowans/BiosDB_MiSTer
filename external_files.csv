@@ -202,3 +202,7 @@ games/WonderSwan/boot.rom,https://archive.org/download/mister_bios_db/WonderSwan
 games/WonderSwan/boot1.rom,https://archive.org/download/mister_bios_db/WonderSwan.zip/boot1.rom,8192,880893bd5a7d53fff826bd76a83d566e,bios,overwrite:false,
 games/WonderSwanColor/boot.rom,https://archive.org/download/mister_bios_db/WonderSwan.zip/boot.rom,4096,54b915694731cc22e07d3fb8a00ee2db,bios mgl-bios,overwrite:false,
 games/WonderSwanColor/boot1.rom,https://archive.org/download/mister_bios_db/WonderSwan.zip/boot1.rom,8192,880893bd5a7d53fff826bd76a83d566e,bios mgl-bios,overwrite:false,
+games/ngage/boot0.rom,https://archive.org/download/mister_bios_db/ngage.zip/boot0.rom,16777216,c625bd182f195baf81e7edc84c20b78e,bios,overwrite:false,
+games/ngage/boot1.rom,https://archive.org/download/mister_bios_db/ngage.zip/boot1.rom,8388608,88ef50f2ab5a08727303a716f2f170f8,bios,overwrite:false,
+games/ngage/boot0.vhd,https://archive.org/download/mister_bios_db/ngage.zip/boot0.vhd,4194304,b33e47f0c12c9dd27a0db888221bba62,bios,overwrite:false,
+games/ngage/boot1.vhd,https://archive.org/download/mister_bios_db/ngage.zip/boot1.vhd,65536,7e5877f804d9d8aeeefd64e7dc1724b4,bios,overwrite:false,
